@@ -1,7 +1,7 @@
-package es.upm.grise.profundizacion.cruiseControl;
+package java.es.upm.grise.profundizacion.cruiseControl;
 
-import es.upm.grise.profundizacion.exceptions.IncorrectSpeedSetException;
-import es.upm.grise.profundizacion.exceptions.SpeedSetAboveSpeedLimitException;
+import java.es.upm.grise.profundizacion.exceptions.IncorrectSpeedSetException;
+import java.es.upm.grise.profundizacion.exceptions.SpeedSetAboveSpeedLimitException;
 
 public class CruiseControl {
 	
