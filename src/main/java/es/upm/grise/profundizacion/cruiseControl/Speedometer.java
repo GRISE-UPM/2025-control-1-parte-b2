@@ -1,4 +1,4 @@
-package java.es.upm.grise.profundizacion.cruiseControl;
+package es.upm.grise.profundizacion.cruiseControl;
 
 public interface Speedometer {
 	
